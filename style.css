@@ -1,0 +1,56 @@
+/* Contact Form Styling */
+#contactForm {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Input & Textarea Styling */
+#contactForm input,
+#contactForm textarea {
+    transition: all 0.3s ease-in-out;
+    backdrop-filter: blur(4px);
+}
+
+/* Focus Effect */
+#contactForm input:focus,
+#contactForm textarea:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #fff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+}
+
+/* Error Message Styling */
+.error-message {
+    font-size: 0.85rem;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+/* Success Message */
+#successMessage {
+    text-align: center;
+    font-size: 1rem;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Button Hover Animation */
+#contactForm button {
+    transition: all 0.3s ease-in-out;
+}
+
+#contactForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
